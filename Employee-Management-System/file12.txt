@@ -1,0 +1,7 @@
+Employee ID:12
+Employee Name     :Akash
+Father's Name     :Sunil kumar
+Employee Contact  :67463537
+Email Information :akashmittal394@gmail.com
+Employee position :intern
+Employee Salary   :nil
